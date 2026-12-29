@@ -1,0 +1,30 @@
+---
+pagetitle: "Robert Robison"
+description: "Lead data scientist working on causal inference, experimentation and forecasting."
+image: images/headshot.jpg
+---
+
+::: {.intro}
+![](images/headshot.jpg){fig-alt="Robert Robison"}
+
+::: {}
+# Robert Robison
+
+I'm a lead data scientist and I work with commercial clients. My research is on causal inference and experimentation, mainly how far you can trust the uncertainty that common tools report.
+:::
+:::
+
+## Research
+
+**Synthetic Control Intervals Are Too Narrow: Auditing Open-Source Packages Using Real Data**  
+Preprint in preparation. [Code and results](https://github.com/robert-robison/synthetic-control-intervals)
+
+## Projects
+
+- [Bayesian college basketball efficiency system](https://github.com/robert-robison/cbbsignal): team ratings built in Stan from scraped game data.
+- [Forecasting hotel demand](https://github.com/robert-robison/hotel-booking-demand): time series forecasting with LightGBM on a small dataset.
+- [Predicting test question performance](https://www.kaggle.com/code/rar4dx/two-feature-model): an interpretable classifier with two features.
+
+## Contact
+
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/robert-robison/).

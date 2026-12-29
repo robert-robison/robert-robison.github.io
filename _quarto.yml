@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+  render: ["*.qmd", "!README.md"]
+
+website:
+  title: "Robert Robison"
+  site-url: https://robert-robison.github.io
+  description: "Causal inference, experimentation and forecasting."
+  draft-mode: gone          # drafts never reach the published site
+  open-graph: true
+  twitter-card: true
+  navbar:
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Blog
+        href: blog/index.qmd
+      - icon: github
+        href: https://github.com/robert-robison
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/robert-robison/
+        aria-label: LinkedIn
+  page-footer:
+    left: "© Robert Robison"
+    right:
+      - text: RSS
+        href: blog/index.xml
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: false
+    code-copy: true
