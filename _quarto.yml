@@ -6,7 +6,7 @@ project:
 website:
   title: "Robert Robison"
   site-url: https://robert-robison.github.io
-  description: "Causal inference, experimentation and forecasting."
+  description: "Forecasting, machine learning, AI agents and causal inference."
   draft-mode: gone          # drafts never reach the published site
   open-graph: true
   twitter-card: true
@@ -14,6 +14,8 @@ website:
     right:
       - text: Home
         href: index.qmd
+      - text: Publications
+        href: publications.qmd
       - text: Blog
         href: blog/index.qmd
       - icon: github

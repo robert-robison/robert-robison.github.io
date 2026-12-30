@@ -1,6 +1,6 @@
 ---
 pagetitle: "Robert Robison"
-description: "Lead data scientist working on causal inference, experimentation and forecasting."
+description: "Lead data scientist working on forecasting, machine learning, AI agents and causal inference."
 image: images/headshot.jpg
 ---
 
@@ -10,20 +10,40 @@ image: images/headshot.jpg
 ::: {}
 # Robert Robison
 
-I'm a lead data scientist and I work with commercial clients. My research is on causal inference and experimentation, mainly how far you can trust the uncertainty that common tools report.
+I'm a lead data scientist. Since 2019 I've worked as a consultant, building forecasting, machine learning and AI systems for companies in retail, manufacturing, energy, healthcare and financial services.
 :::
 :::
 
-## Research
+I like problems where the uncertainty matters as much as the prediction. That has meant forecasts that give a full range of outcomes, models built on very little data, and checking whether a result that looks significant really is.
+
+## What I work on
+
+**Forecasting.** Demand and sales forecasting, from single products up to company totals, with uncertainty that holds up in backtests. I've presented this work at the International Symposium on Forecasting.
+
+**Machine learning in production.** Building models and the pipelines that keep them running, including deployment, monitoring and retraining. I often use Bayesian methods when data is sparse.
+
+**AI agents and document processing.** Agents that let people query company data in plain language, and systems that turn messy documents into structured records, with people approving the changes that matter.
+
+**Causal inference and experimentation.** A/B tests, geo experiments, and measuring impact when a randomized test isn't possible.
+
+## Current research
 
 **Synthetic Control Intervals Are Too Narrow: Auditing Open-Source Packages Using Real Data**  
 Preprint in preparation. [Code and results](https://github.com/robert-robison/synthetic-control-intervals)
 
-## Projects
+My earlier papers cover machine learning, emergency medicine and aerodynamics. They're on the [publications page](publications.qmd).
+
+## Side projects
 
 - [Bayesian college basketball efficiency system](https://github.com/robert-robison/cbbsignal): team ratings built in Stan from scraped game data.
 - [Forecasting hotel demand](https://github.com/robert-robison/hotel-booking-demand): time series forecasting with LightGBM on a small dataset.
 - [Predicting test question performance](https://www.kaggle.com/code/rar4dx/two-feature-model): an interpretable classifier with two features.
+
+## Background
+
+- Assistant Editor for Methodology, *American Journal of Emergency Medicine*, since 2022. I review the statistics and machine learning in submitted papers.
+- M.S. Analytics, Georgia Institute of Technology, 2020
+- B.S. Aerospace Engineering, University of Virginia, 2016
 
 ## Contact
 

@@ -1,0 +1,31 @@
+---
+title: "Publications"
+description: "Papers by Robert Robison on machine learning, medicine and aerodynamics."
+---
+
+## Machine learning and statistics
+
+**Synthetic Control Intervals Are Too Narrow: Auditing Open-Source Packages Using Real Data**  
+R. Robison. Preprint in preparation. [Code and results](https://github.com/robert-robison/synthetic-control-intervals)
+
+[**Differential Equation Approximation Using Gradient-Boosted Quantile Regression**](https://doi.org/10.2514/6.2024-0107)  
+R. Robison, T. Shafer, V. Diloreto, N. M. Alexandrov, M. B. Shahid, C. H. Fleming. *AIAA SCITECH 2024 Forum*, 2024.
+
+## Medicine
+
+[**QT interval prolongation and the risk of malignant ventricular dysrhythmia and/or cardiac arrest: Systematic search and narrative review of risk related to the magnitude of QT interval length**](https://doi.org/10.1016/j.ajem.2021.05.032)  
+L. B. Robison, W. J. Brady, R. A. Robison, N. Charlton. *The American Journal of Emergency Medicine*, 49, 40–47, 2021.
+
+[**QT interval prolongation and the rate of malignant ventricular dysrhythmia and cardiac arrest in adult poisoned patients**](https://doi.org/10.1016/j.ajem.2021.04.077)  
+L. B. Robison, W. J. Brady, R. A. Robison, C. Bracy, M. Schneck, N. Charlton. *The American Journal of Emergency Medicine*, 46, 156–159, 2021.
+
+## Aerospace
+
+[**Critical Protuberance Height for Transition of Leading Edge Boundary Layers**](https://doi.org/10.2514/1.c034651)  
+R. Robison, E. Loth. *Journal of Aircraft*, 55(5), 1905–1913, 2018.
+
+[**Thermal Alternating Polymer Nanocomposite (TAPNC) Coating Designed to Prevent Aerodynamic Insect Fouling**](https://doi.org/10.1038/srep38459)  
+I. S. Bayer, K. G. Krishnan, R. Robison, E. Loth, D. H. Berry, T. E. Farrell, J. D. Crouch. *Scientific Reports*, 6, 38459, 2016.
+
+[**Characterization of Insect Residue on an Aerodynamic Leading Edge**](https://doi.org/10.2514/6.2016-3445)  
+K. G. H. Krishnan, R. Robison, F. Tetteh, E. Loth, T. Farrell, J. D. Crouch, D. Berry. *8th AIAA Atmospheric and Space Environments Conference*, 2016.
