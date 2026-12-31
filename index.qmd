@@ -10,21 +10,21 @@ image: images/headshot.jpg
 ::: {}
 # Robert Robison
 
-I'm a lead data scientist. Since 2019 I've worked as a consultant, building forecasting, machine learning and AI systems for companies in retail, manufacturing, energy, healthcare and financial services.
+[Lead Data Scientist]{.role}
 :::
 :::
 
-I like problems where the uncertainty matters as much as the prediction. That has meant forecasts that give a full range of outcomes, models built on very little data, and checking whether a result that looks significant really is.
+Since 2019 I've worked as a consultant, building forecasting, machine learning, and AI systems for companies in retail, manufacturing, energy, healthcare, and financial services. I especially enjoy problems involving uncertainty quantification, which for me has been forecasts that give a full range of outcomes, models built on very little data, and checking validity of supposedly significant results.
 
 ## What I work on
 
-**Forecasting.** Demand and sales forecasting, from single products up to company totals, with uncertainty that holds up in backtests. I've presented this work at the International Symposium on Forecasting.
+**Forecasting.** Demand and sales forecasting, from single products up to company totals. Custom methods for full probability distributions to quantify uncertainty, which I've presented at the International Symposium on Forecasting.
 
-**Machine learning in production.** Building models and the pipelines that keep them running, including deployment, monitoring and retraining. I often use Bayesian methods when data is sparse.
+**Machine learning in production.** Building models and pipelines, including deployment, monitoring, and retraining. Including the use of Bayesian methods when appropriate.
 
-**AI agents and document processing.** Agents that let people query company data in plain language, and systems that turn messy documents into structured records, with people approving the changes that matter.
+**AI agents and document processing.** Agents that let people query and analyze company data in plain language, and systems that turn messy documents into structured records. Human in the loop as necessary and appropriate.
 
-**Causal inference and experimentation.** A/B tests, geo experiments, and measuring impact when a randomized test isn't possible.
+**Causal inference and experimentation.** A/B tests, geo experiments, and measuring impact when randomized tests aren't feasible.
 
 ## Current research
 
