@@ -9,5 +9,4 @@ Posts live in `blog/posts/<name>/index.qmd`. A post with `draft: true` is left o
 
 ## Publishing
 
-1. In the GitHub repo settings, under Pages, set the source to **GitHub Actions** (needed once, before merging this version to `main`).
-2. Run the **Publish site** workflow by hand from the Actions tab. Pushing to `main` does not publish.
+Every push to `main` publishes the site within a few minutes. The **Publish site** workflow can also be run by hand from the Actions tab. The Pages source in the repo settings must stay on **GitHub Actions**.
